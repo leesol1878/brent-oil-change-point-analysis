@@ -1,0 +1,13 @@
+event_name,start_date,description,event_type
+Gulf War,1990-08-02,"Iraq invades Kuwait, disrupting oil supply",Conflict
+Asian Financial Crisis,1997-07-01,"Financial crisis starts in Asia, reducing demand",Economic
+9/11 Attacks,2001-09-11,"Terrorist attacks in US, market uncertainty",Terrorism
+Iraq War,2003-03-20,"US-led invasion of Iraq, oil supply concerns",Conflict
+Global Financial Crisis,2008-09-15,"Lehman Brothers collapse, global recession",Economic
+Arab Spring,2010-12-18,Political protests across Middle East,Political
+Iran Sanctions,2012-01-01,International sanctions on Iranian oil exports,Sanctions
+Oil Price Crash,2014-06-01,"OPEC increases production, prices collapse",Supply
+COVID-19 Pandemic,2020-03-11,Global lockdowns reduce oil demand dramatically,Demand Shock
+Russia-Ukraine War,2022-02-24,"Russia invades Ukraine, supply disruption",Conflict
+OPEC Production Cut 2016,2016-12-01,OPEC and non-OPEC agree to cut production,Supply
+Hurricane Katrina,2005-08-23,Hurricane Katrina damages US oil infrastructure,Natural Disaster
