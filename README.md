@@ -65,7 +65,18 @@ pip install -r requirements.txt
 
 pytest tests/
 
+## Dashboard
 
+![Dashboard Full View](screenshots/dashboard_full.png)
+
+### Features
+- Interactive price chart with event highlighting
+- Date range filtering
+- Event impact analysis
+- Key metrics display
+
+![Event Highlight](screenshots/event_highlight.png)
+![Event Impact](screenshots/event_impact.png)
 
 \---
 
